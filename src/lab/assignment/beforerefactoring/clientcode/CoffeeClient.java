@@ -1,17 +1,22 @@
 package lab.assignment.beforerefactoring.clientcode;
 
-import lab.assignment.beforerefactoring.CoffeeMaker;
+import lab.assignment.beforerefactoring.*;
 
 public class CoffeeClient {
 
 
     public static void main(String[] args) {
-        CoffeeMaker starbuzz = new CoffeeMaker();
-        starbuzz.prepareMochaCoffee();
+        CoffeeTemplate mocha = new Mocha();
+        CoffeeTemplate cappuccino = new Cappuccino();
+        CoffeeTemplate americano = new Americano();
 
         System.out.println("********************");
-
-        starbuzz.prepareCapuccinoCoffee();
+        mocha.prepareCoffee();
+        System.out.println("********************");
+        cappuccino.prepareCoffee();
+        System.out.println("********************");
+        americano.prepareCoffee();
+        System.out.println("********************");
 
     }
 
